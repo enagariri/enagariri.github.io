@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>エナガりりちゃんの世界マップ｜Riri's World Map</title>
+  <meta name="description" content="世界マップを開いて、りりちゃんと伝説の動物の物語を見つけよう。">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261104">
+  <link rel="stylesheet" href="world-map.css">
+  <script defer src="world-map.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="images/favicon.png" alt="" width="36" height="36">
+      <span>エナガりりちゃん</span>
+    </a>
+    <nav class="site-nav" aria-label="メインメニュー">
+      <a href="index.html#top">トップ</a>
+      <a href="index.html#characters">キャラクター</a>
+      <a href="index.html#story">ストーリー</a>
+      <a href="ehon.html">絵本</a>
+      <a href="index.html#music">楽曲</a>
+      <a href="index.html#sns">SNS</a>
+      <a href="world-map.html" aria-current="page">世界マップ</a>
+      <a href="youtube.html">YouTube</a>
+    </nav>
+  </header>
+
+  <main class="world-page">
+    <h1 class="section-title"><span>エナガりりちゃんの世界マップ</span></h1>
+    <p class="world-subtitle" lang="en">Riri's World Map</p>
+    <p class="world-help">地名にマウスを合わせるか、タップして物語を見つけよう。</p>
+
+    <div class="world-atlas">
+      <div class="world-scroll">
+        <div class="world-map" id="world-map">
+          <img class="world-art" src="images/world/map.webp" width="1670" height="942"
+               alt="中央のオーロラを囲む、森、氷の国、火山、星の砂丘を描いた世界地図">
+        </div>
+      </div>
+
+      <section class="world-detail" id="world-detail" aria-labelledby="world-name">
+        <img id="world-portrait" width="720" height="405" hidden alt="">
+        <div class="world-detail-copy">
+          <h2 id="world-name">地図をめぐる</h2>
+          <p class="world-english" id="world-english" lang="en">Explore the map</p>
+          <p id="world-story">伝説の動物とりりちゃんが暮らす場所を選んでね。</p>
+          <a id="world-video" class="world-video" target="_blank" rel="noopener" hidden>YouTubeで物語を見る ↗</a>
+        </div>
+      </section>
+    </div>
+
+    <nav id="world-places" class="world-places" aria-label="地名の一覧"></nav>
+  </main>
+
+  <footer class="site-footer">
+    <img src="images/top-small.webp" alt="" width="120" height="120" loading="lazy">
+    <p><small>&copy; エナガりりちゃん</small></p>
+  </footer>
+</body>
+</html>
