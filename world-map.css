@@ -1,0 +1,123 @@
+.world-page {
+  --world-type-ja: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --world-type-en: "Cinzel", Georgia, serif;
+  width: min(96%, 1440px);
+  margin: 2rem auto 4rem;
+  color: #2e4b3c;
+}
+.world-page .section-title, .world-detail h2, .world-index-item {
+  font-family: var(--world-type-ja);
+  font-weight: 700;
+}
+.world-page .section-title {
+  letter-spacing: .06em;
+}
+.world-subtitle, .world-help {
+  text-align: center;
+}
+.world-subtitle, .world-english {
+  font-family: var(--world-type-en);
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+.world-atlas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(235px, 25%);
+  gap: 1rem;
+  align-items: start;
+}
+.world-scroll {
+  overflow: auto;
+  border-radius: .75rem;
+}
+.world-map {
+  position: relative;
+  min-width: 760px;
+  font-family: var(--world-type-ja);
+}
+.world-art {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.world-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-width: 8.5rem;
+  padding: .22rem .36rem;
+  border: 2px solid #a57836;
+  border-radius: .5rem;
+  background: #fff4d2;
+  color: #362713;
+  font: 700 .8rem/1.3 var(--world-type-ja);
+  cursor: pointer;
+  box-shadow: 0 2px 7px #37291165;
+}
+.world-pin span, .world-index-item span {
+  display: block;
+  font-family: var(--world-type-en);
+  font-size: .69rem;
+  font-weight: 600;
+}
+.world-pin:hover, .world-pin[aria-pressed="true"],
+.world-index-item:hover, .world-index-item[aria-pressed="true"] {
+  background: #2e4b3c;
+  color: #fff7df;
+}
+.world-pin:focus-visible, .world-index-item:focus-visible {
+  outline: 3px solid #1a4438;
+  outline-offset: 3px;
+}
+.world-detail {
+  overflow: hidden;
+  border: 1px solid #d9c9aa;
+  border-radius: .75rem;
+  background: #fffaf0;
+}
+.world-detail img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #f5edde;
+}
+.world-detail [hidden] {
+  display: none;
+}
+.world-detail-copy {
+  padding: .9rem 1rem 1.1rem;
+}
+.world-detail h2, .world-detail p {
+  margin: 0 0 .5rem;
+}
+.world-video {
+  display: inline-block;
+  padding: .5rem .75rem;
+  border-radius: .4rem;
+  background: #2e4b3c;
+  color: white;
+}
+.world-places {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: .5rem;
+  margin-top: 1rem;
+}
+.world-index-item {
+  padding: .5rem;
+  border: 1px solid #d9c9aa;
+  border-radius: .4rem;
+  background: #fffaf0;
+  color: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
+@media (max-width: 850px) {
+  .world-atlas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .world-detail img {
+    max-height: 320px;
+  }
+}
