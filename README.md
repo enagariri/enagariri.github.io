@@ -13,6 +13,7 @@
 ```
 index.html     ページ本体（トップ／キャラクター紹介／ストーリー／SNS）
 pendant.html   三姉妹の小さなペンダント紹介ページ
+calendar.html  2027年 水彩カレンダーの無料ダウンロードページ（トップの「プレゼント」から案内）
 ehon.html      三姉妹の絵本ページ（ページをめくって読むおはなし）
 stories.html   ehon.html への転送ページ（以前のURL用）
 youtube.html   YouTube紹介ページ（最新動画の埋め込みつき）
@@ -28,7 +29,9 @@ images/
     original/pendant-sisters-all.webp   4分割前の元画像（変更なし）
     original/pendant-sisters-christmas.webp   クリスマスのおはなしの元画像（変更なし）
     christmas.webp / christmas.jpg   クリスマスのおはなしの画像（1000px）
+  calendar/               2027年カレンダーの表紙・12か月の絵・見本（各 .webp と .jpg、1200px）
   favicon.png             ブラウザのタブに出るアイコン
+downloads/     ダウンロード用ファイル（riri-calendar-2027-sunday.pdf：日曜はじまり・祝日入り／riri-calendar-2027-monday.pdf：月曜はじまり）
 .nojekyll      GitHub Pages で Jekyll 処理をしないための空ファイル
 ```
 
